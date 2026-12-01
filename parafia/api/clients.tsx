@@ -391,6 +391,48 @@ const clients = {
       "longitude": -87.773286
     },
     {
+      "name": "Chicago: Św. Władysława",
+      "schedule": "",
+      "announcement": "",
+      "other": "",
+      "description": "",
+      "contact": "https://stladislauschicago.org/",
+      "live": "https://www.youtube.com/@wadysawowochicago1062/streams",
+      "active": true
+      "week": ["15:15", "02:00", "00:00sob"],
+      "sunday": ["14:30", "16:00", "17:30", "19:00", "02:00"],
+      "latitude": 41.941672,
+      "longitude": -87.761082
+    },
+    {
+      "name": "Chicago: Trójcy Świętej",
+      "schedule": "",
+      "announcement": "",
+      "other": "",
+      "description": "",
+      "contact": "https://trojcowo.com/",
+      "live": "https://www.youtube.com/@trojcowochicago/streams",
+      "active": true
+      "week": ["15:00", "02:30*"],
+      "sunday": ["14:00", "16:00", "18:00", "23:00", "03:00"],
+      "latitude": 41.902319,
+      "longitude": -87.663074
+    },
+    {
+      "name": "Chicago: Św. Bruno i Ryszarda",
+      "schedule": "",
+      "announcement": "",
+      "other": "",
+      "description": "",
+      "contact": "https://www.stsbrunorichard.org/",
+      "live": "https://www.youtube.com/@st.brunochicago2398/streams",
+      "active": true
+      "week": ["15:00", "01:00pt", "23:30sob"],
+      "sunday": ["17:30", "19:30", "02:00"],
+      "latitude": 41.801837,
+      "longitude": -87.733563
+    },
+    {
       "name": "Chodzież: Parafia pw św. Floriana",
       "schedule": "https://florianchodziez.pl/index.php/intencje-mszalne/#jm-maincontent",
       "announcement": "https://florianchodziez.pl/index.php/ogloszenia-parafialne/#jm-maincontent",
@@ -969,6 +1011,7 @@ const clients = {
       "contact": "http://gorecko.pl/",
       "other": "http://mogily.pl/goreckokoscielne",
       "live": "https://gorecko.pl/transmisja/",
+      "active": true,
       "week": ["17:00"],
       "sunday": ["08:00", "10:00", "12:00"],
       "description": "",
@@ -1780,6 +1823,20 @@ const clients = {
       "description": "",
       "latitude": 49.994088,
       "longitude": 19.933657
+    },
+    {
+      "name": "Kraków, Wola Duchacka: Zmartwychwstania Pańskiego",
+      "schedule": "",
+      "announcement": "",
+      "contact": "https://wola1.xcr.pl/",
+      "other": "",
+      "live": "https://www.youtube.com/@woladuchacka2888/streams",
+      "active": false,
+      "week": ["06:30", "07:30", "18:00"],
+      "sunday": ["07:00", "08:30", "10:00", "11:30", "13:00", "18:00", "19:30"],
+      "description": "",
+      "latitude": 50.023649,
+      "longitude": 19.964666
     },
     {
       "name": "Kraków, Wzgórza: Parafia pw Miłosierdzia Bożego",
@@ -3300,6 +3357,20 @@ const clients = {
       "description": "",
       "latitude": 54.080749,
       "longitude": 15.014904
+    },
+    {
+      "name": "Rimini: Matki Bożej Łaskawej",
+      "schedule": "",
+      "announcement": "",
+      "contact": "https://www.legrazierimini.it/",
+      "other": "",
+      "live": "https://www.youtube.com/@legrazieRimini/streams",
+      "active": false,
+      "week": ["06:30", "17:00"],
+      "sunday": ["09:30", "11:30", "17:00"],
+      "description": "",
+      "latitude": 44.039995,
+      "longitude": 12.548368
     },
     {
       "name": "Rogów nad Olzą: Parafia pw NSPJ",
