@@ -412,7 +412,7 @@ const clients = {
       "description": "",
       "contact": "https://trojcowo.com/",
       "live": "https://www.youtube.com/@trojcowochicago/streams",
-      "active": true
+      "active": true,
       "week": ["15:00", "02:30*"],
       "sunday": ["14:00", "16:00", "18:00", "23:00", "03:00"],
       "latitude": 41.902319,
