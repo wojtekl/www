@@ -865,13 +865,13 @@ const Signin = () => {
   }
   
   return <div class="d-flex align-items-center py-4 bg-body-tertiary">
+    <div class="alert alert-info" role="alert">
+      <h4 class="alert-heading">{t('label_try_title')}</h4>
+      <p>{t('label_try_description')}</p>
+      <hr />
+      <p class="mb-0">{t('label_try_footer')}</p>
+    </div>
     <main class="form-signin w-100 m-auto" style={{maxWidth: '330px', padding: '1rem'}}>
-      <div class="alert alert-info" role="alert">
-        <h4 class="alert-heading">{t('label_try_title')}</h4>
-        <p>{t('label_try_description')}</p>
-        <hr />
-        <p class="mb-0">{t('label_try_footer')}</p>
-      </div>
       {signinFailure && <div class="alert alert-danger" role="alert">{t('label_signin_failure')}</div>}
       <form id="form_signin" enctype="multipart/form-data" onSubmit={handleSubmit}>
         <h1 class="h3 mb-3 fw-normal">{t('label_please_sign_in')}</h1>
@@ -1103,8 +1103,6 @@ const Selected = () => {
 
   const urls = 'pl' === store.getState().lang ? selected : {
     ...selected,
-    schedule: `${translate}${selected.schedule}`,
-    announcement: `${translate}${selected.announcement}`,
     contact: `${translate}${selected.contact}`
   }
 
@@ -1120,8 +1118,6 @@ const Selected = () => {
       </ol>
     </nav>
     { selected ? <div class="list-group">
-      <a href={urls.schedule} rel="external" class="list-group-item list-group-item-action">{t('list_schedule')}</a>
-      <a href={urls.announcement} rel="external" class="list-group-item list-group-item-action">{t('list_announcement')}</a>
       <a href={urls.contact} rel="external" class="list-group-item list-group-item-action">{t('list_contact')}</a>
       { selected.other && <a href={selected.other} rel="external" class="list-group-item list-group-item-action">{t('list_other')}</a> }
       { selected.live && <a href={selected.live} rel="external" class="list-group-item list-group-item-action">{t('list_live')}</a> }
@@ -1243,7 +1239,6 @@ const Navi = ({ current }) => {
             <li><a href="https://biblia.deon.pl/" rel="external" class="dropdown-item">Biblia Tysiąclecia</a></li>
             <li><a href={t('url_privacy')} rel="privacy-policy" class="dropdown-item">{t('nav_privacy')}</a></li>
             <li><a href="https://wlap.pl/" rel="author" class="dropdown-item">{t('nav_aboutus')}</a></li>
-            <li><a href="https://cennik.wlap.pl/" rel="external" class="dropdown-item">Historia cen produktów spożywczych w marketach</a></li>
           </ul>
         </div>
         <div class="nav-item"><a class="nav-link link-danger" href="#" onClick={handleInstall}>{t('nav_install')}</a></div>
