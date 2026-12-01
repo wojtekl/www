@@ -1148,7 +1148,9 @@ const List = () => {
     }
     if (live) {
       preFiltered = preFiltered.filter(i => ((true === i.live) && !!i.incoming) || !!i.active)
+      console.log('raz', preFiltered)
       preFiltered.sort((a, b) => a.incoming.localeCompare(b.incoming))
+      console.log('dwa', preFiltered)
     }
     setFiltered(2 < query.length ? preFiltered.filter(i => i.name.toLowerCase().includes(query)) : preFiltered)
   }, [query, active, live])
