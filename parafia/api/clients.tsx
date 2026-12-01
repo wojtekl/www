@@ -1539,6 +1539,20 @@ const clients = {
       "longitude": 18.91859
     },
     {
+      "name": "Knock: Naszej Pani z Knock",
+      "schedule": "",
+      "announcement": "",
+      "contact": "https://www.knockshrine.ie/",
+      "other": "",
+      "live": "https://www.youtube.com/@KnockShrineCeremonies/streams",
+      "active": false,
+      "week": [],
+      "sunday": ["13:00", "16:00"],
+      "description": "",
+      "latitude": 53.792056,
+      "longitude": -8.917127
+    },
+    {
       "name": "Kobielice: Parafia pw Najświętszej Maryi Panny Królowej Polski",
       "schedule": "",
       "announcement": "",
@@ -2930,6 +2944,20 @@ const clients = {
       "longitude": 21.291378
     },
     {
+      "name": "Plaveć: Małgorzaty Antiocheńskiej",
+      "schedule": "",
+      "announcement": "",
+      "contact": "https://farnostplavec.sk/",
+      "other": "",
+      "live": "https://www.youtube.com/@farnostplavec953/streams",
+      "active": false,
+      "week": ["06:00*", "18:00*"],
+      "sunday": ["07:30", "10:30"],
+      "description": "",
+      "latitude": 49.258148,
+      "longitude": 20.840112
+    },
+    {
       "name": "Pleśna: Parafia pw Wniebowzięcia NMP",
       "schedule": "https://plesna.diecezjatarnow.pl/intencje",
       "announcement": "https://plesna.diecezjatarnow.pl/ogloszenia",
@@ -3709,6 +3737,20 @@ const clients = {
       "description": "",
       "latitude": 51.590056,
       "longitude": 18.718198
+    },
+    {
+      "name": "Sithalapakkam: Św. Antoniego",
+      "schedule": "",
+      "announcement": "",
+      "contact": "https://spakkamstantony.org/",
+      "other": "",
+      "live": "https://www.youtube.com/@EnAayanae/streams",
+      "active": true,
+      "week": ["02:00"],
+      "sunday": ["03:00", "06:00"],
+      "description": "",
+      "latitude": 12.879969,
+      "longitude": 80.192159
     },
     {
       "name": "Skawa: Parafia pw NMP Wspomożycielki Wiernych",
