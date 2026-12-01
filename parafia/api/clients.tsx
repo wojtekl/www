@@ -398,7 +398,7 @@ const clients = {
       "description": "",
       "contact": "https://stladislauschicago.org/",
       "live": "https://www.youtube.com/@wadysawowochicago1062/streams",
-      "active": true
+      "active": true,
       "week": ["15:15", "02:00", "00:00sob"],
       "sunday": ["14:30", "16:00", "17:30", "19:00", "02:00"],
       "latitude": 41.941672,
@@ -426,7 +426,7 @@ const clients = {
       "description": "",
       "contact": "https://www.stsbrunorichard.org/",
       "live": "https://www.youtube.com/@st.brunochicago2398/streams",
-      "active": true
+      "active": true,
       "week": ["15:00", "01:00pt", "23:30sob"],
       "sunday": ["17:30", "19:30", "02:00"],
       "latitude": 41.801837,
