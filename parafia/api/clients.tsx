@@ -2,11 +2,10 @@ const clients = {
   clients: [
     {
       "name": "Adamówka: Matki Bożej Królowej Rodziny",
-      "schedule": "",
-      "announcement": "",
       "contact": "",
       "other": "",
       "live": "https://www.youtube.com/@kosciowadamowce7933/streams",
+      "active": false,
       "week": [],
       "sunday": ["16:30"],
       "description": "",
@@ -15,11 +14,10 @@ const clients = {
     },
     {
       "name": "Aleksandrów Łódźki: Parafia pw św. Archaniołów Michała, Gabriela i Rafała",
-      "schedule": "https://www.parafiaarchaniolow.pl/intencje/",
-      "announcement": "https://www.parafiaarchaniolow.pl/ogloszenia/",
       "contact": "https://www.parafiaarchaniolow.pl/kontakt/",
       "other": "",
       "live": "https://www.youtube.com/@parafiaswietycharchanioowr5367/streams",
+      "active": false,
       "week": ["07:00", "17:30", "18:00"],
       "sunday": ["07:00", "09:00", "10:30*", "12:00", "18:00"],
       "description": "",
@@ -613,6 +611,18 @@ const clients = {
       "description": "",
       "latitude": 50.048977,
       "longitude": 21.426467
+    },
+    {
+      "name": "Dębowiec: Najświętszej Maryi Panny z La Salette",
+      "contact": "https://sanktuarium.saletyni.pl/",
+      "other": "",
+      "live": "https://www.youtube.com/@bazylika_debowiec/streams",
+      "active": true,
+      "week": ["07:00", "10:30", "18:00"],
+      "sunday": ["07:00", "09:30", "11:00", "15:00", "18:00"],
+      "description": "",
+      "latitude": 49.684091,
+      "longitude": 21.465687
     },
     {
       "name": "Dobrzany: Parafia pw św. Michała Archanioła",
@@ -2360,6 +2370,18 @@ const clients = {
       "longitude": 19.958001
     },
     {
+      "name": "Miechów: Grobu Bożego",
+      "contact": "https://www.bazylikamiechow.pl/",
+      "other": "",
+      "live": "https://www.youtube.com/@bazylikagrobubozegowmiecho7713/streams",
+      "active": false,
+      "week": ["06:30", "07:00", "18:00"],
+      "sunday": ["07:00", "08:30", "10:00", "11:30", "13:00", "16:30", "18:00"],
+      "description": "",
+      "latitude": 50.357528,
+      "longitude": 20.026762
+    },
+    {
       "name": "Mielec: Parafia pw Ducha Świętego",
       "schedule": "https://www.duch.mielec.pl/msze-i-nabozenstwa/",
       "announcement": "https://www.duch.mielec.pl/category/ogloszenia/#content_skip_link_anchor",
@@ -3164,6 +3186,18 @@ const clients = {
       "description": "",
       "latitude": 49.804433,
       "longitude": 22.771678
+    },
+    {
+      "name": "Przemyślany: Apostołów Piotra i Pawła",
+      "contact": "https://przemyslany-sdb.com/aktualnosci/",
+      "other": "",
+      "live": "https://www.youtube.com/@kosciopiotraipawawprzemysl9692/streams",
+      "active": false,
+      "week": ["11:00", "19:00"],
+      "sunday": ["11:00", "12:30"],
+      "description": "",
+      "latitude": 49.665184,
+      "longitude": 24.558657
     },
     {
       "name": "Przespolew: Parafia św. Katarzyny Aleksandryjskiej i MB Pocieszenia",
@@ -4024,6 +4058,18 @@ const clients = {
       "description": "",
       "latitude": 50.102443,
       "longitude": 20.579064
+    },
+    {
+      "name": "Suwałki: Św. Aleksandra",
+      "contact": "https://aleksander.suwalki.pl/",
+      "other": "https://cmentarzsuwalki.pl/",
+      "live": "https://www.youtube.com/@ualeksandra/streams",
+      "active": false,
+      "week": ["06:30", "07:30", "18:00"],
+      "sunday": ["07:30", "09:00", "10:30", "12:00", "16:00", "18:00"],
+      "description": "",
+      "latitude": 54.101805,
+      "longitude": 22.926871
     },
     {
       "name": "Syców: Parafia pw MB Częstochowskiej",
