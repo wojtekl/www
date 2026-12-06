@@ -1388,6 +1388,18 @@ const clients = {
       "longitude": 20.495089
     },
     {
+      "name": "Kąclowa: NMP Wniebowziętej",
+      "contact": "https://kaclowa.parafia.info.pl/",
+      "other": "",
+      "live": "https://www.youtube.com/@kaclowaparafia6350/streams",
+      "active": true,
+      "week": ["07:00", "18:00sr"],
+      "sunday": ["07:30", "11:00", "15:00"],
+      "description": "",
+      "latitude": 49.590427,
+      "longitude": 20.963818
+    },
+    {
       "name": "Kętrzyn: Parafia św. Jerzego",
       "schedule": "http://bazylika.ketrzyn.pl/1_12_biuletyn.html#contentArea",
       "announcement": "http://bazylika.ketrzyn.pl/1_3_aktualnosci.html#contentArea",
@@ -1649,12 +1661,11 @@ const clients = {
       "longitude": 18.339569
     },
     {
-      "name": "Kraków: Parafia pw św. Najświętszego Serca Pana Jezusa",
-      "schedule": "https://bazylika.jezuici.pl/intencje-mszalne/",
-      "announcement": "https://bazylika.jezuici.pl/ogloszenia/",
-      "contact": "https://bazylika.jezuici.pl/o-bazylice/",
+      "name": "Kraków: Najświętszego Serca Pana Jezusa",
+      "contact": "https://bazylika.jezuici.pl/",
       "other": "",
-      "live": "https://www.youtube.com/watch?v=v7E32OUXitc",
+      "live": "https://bazylika.jezuici.pl/transmisja-live/",
+      "active": true,
       "week": ["06:00", "07:00", "08:00", "09:00", "15:30", "18:00"],
       "sunday": ["06:00", "07:30", "09:00", "11:00", "12:30", "15:30", "18:00"],
       "description": "",
@@ -2116,6 +2127,30 @@ const clients = {
       "description": "",
       "latitude": 51.228225,
       "longitude": 22.519701
+    },
+    {
+      "name": "Lublin: Św. Stanisława Biskupa i Męczennika",
+      "contact": "https://kulturanazlotej.pl/",
+      "other": "",
+      "live": "https://www.youtube.com/@DominikanieLublinYT/streams",
+      "active": false,
+      "week": ["07:30", "09:00", "12:00", "18:00"],
+      "sunday": ["07:30", "09:00", "10:30", "12:00", "16:00", "18:00", "20:00"],
+      "description": "",
+      "latitude": 51.247905,
+      "longitude": 22.570030
+    },
+    {
+      "name": "Lublin: Św. Brata Alberta",
+      "contact": "https://lublin.bernardyni.pl/",
+      "other": "",
+      "live": "https://www.youtube.com/@klasztoroo.bernardynowwlub1391/streams",
+      "active": true,
+      "week": ["07:00", "18:00"],
+      "sunday": ["07:00", "09:00", "11:00", "13:00", "18:00", "20:00"],
+      "description": "",
+      "latitude": 51.264879,
+      "longitude": 22.524226
     },
     {
       "name": "Luzino: Parafia pw św. Wawrzyńca",
@@ -3038,6 +3073,18 @@ const clients = {
       "description": "",
       "latitude": 52.369290,
       "longitude": 16.903045
+    },
+    {
+      "name": "Poznań: Matki Bożej Różańcowej",
+      "contact": "https://poznan.dominikanie.pl/",
+      "other": "",
+      "live": "https://www.youtube.com/@DominikaniePozna%C5%84-t7b/streams",
+      "active": false,
+      "week": ["07:00", "08:00", "12:00", "16:00", "17:00", "19:00"],
+      "sunday": ["08:30", "10:00", "11:30", "13:00", "16:00", "17:15en", "19:00", "21:00"],
+      "description": "",
+      "latitude": 52.411392,
+      "longitude": 16.920203
     },
     {
       "name": "Poznań, Zieliniec: Parafia pw Matki Bożej Różańcowej",
@@ -4533,6 +4580,18 @@ const clients = {
       "description": "",
       "latitude": 52.185530,
       "longitude": 21.191951
+    },
+    {
+      "name": "Warszawa, Służew: Św. Dominika",
+      "contact": "https://sluzew.dominikanie.pl/",
+      "other": "https://sluzew.dominikanie.pl/parafia/cmentarz/",
+      "live": "https://www.youtube.com/@dominikanie.sluzew/streams",
+      "active": false,
+      "week": ["07:00", "08:00", "12:00", "18:00", "19:30"],
+      "sunday": ["07:00", "08:00", "09:30", "11:00", "12:30", "14:00", "17:00", "18:30", "20:15"],
+      "description": "",
+      "latitude": 52.175559,
+      "longitude": 21.036217
     },
     {
       "name": "Warszawa, Wilanów: Parafia pw Opatrzności Bożej",
