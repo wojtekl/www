@@ -21,6 +21,7 @@ const getClients = () => {
       latitude: i.latitude,
       longitude: i.longitude,
       live: !!i.live,
+      liveUrl: i.live,
       active: !!i.active,
       incoming: incoming.trim()
     }
