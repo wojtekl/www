@@ -325,6 +325,18 @@ const clients = {
       "longitude": 18.850197
     },
     {
+      "name": "Bytom, Stolarzowice: Chrystusa Kóla",
+      "contact": "https://parafiastolarzowice.pl/",
+      "other": "",
+      "live": "https://www.youtube.com/@parafiabytomstolarzowice6926/featured",
+      "active": false,
+      "week": ["07:00*", "18:00*"],
+      "sunday": ["07:00", "09:00", "11:00", "16:00"],
+      "description": "",
+      "latitude": 50.388267,
+      "longitude": 18.819384
+    },
+    {
       "name": "Chełm: Narodzenia Najświętszej Maryi Panny",
       "contact": "https://bazylika.net/index.php",
       "other": "",
@@ -1674,8 +1686,6 @@ const clients = {
     },
     {
       "name": "Kraków: Parafia pw św. Franciszka z Asyżu",
-      "schedule": "",
-      "announcement": "",
       "contact": "https://franciszkanska.pl/",
       "other": "",
       "live": "https://www.youtube.com/@Bazylika%C5%9Bw.Franciszka/streams",
@@ -1686,9 +1696,18 @@ const clients = {
       "longitude": 19.936092
     },
     {
+      "name": "Kraków: Matki Bożej Saletyńskiej",
+      "contact": "https://krakow.saletyni.pl/",
+      "other": "",
+      "live": "https://www.youtube.com/@saletynikrakowparafia5062/streams",
+      "week": ["06:30ror", "07:00", "18:00"],
+      "sunday": ["07:00", "09:00", "10:30", "12:00", "18:00", "20:00"],
+      "description": "",
+      "latitude": 50.025314,
+      "longitude": 19.930283
+    },
+    {
       "name": "Kraków: Zesłania Ducha Świętego",
-      "schedule": "",
-      "announcement": "",
       "contact": "https://www.ruczaj.diecezja.pl/index.php",
       "other": "",
       "live": "https://www.youtube.com/@parafiazeslaniaduchaswkrk/videos",
@@ -1697,6 +1716,18 @@ const clients = {
       "description": "",
       "latitude": 50.027848,
       "longitude": 19.916451
+    },
+    {
+      "name": "Kraków, Bronowice Małe: św. Antoniego z Padwy",
+      "contact": "https://parafia.bronowicemale.pl/",
+      "other": "",
+      "live": "https://www.youtube.com/@parafiaswantoniegozpadwywk7054/streams",
+      "active": false,
+      "week": ["07:00sob", "18:30"],
+      "sunday": ["08:00", "10:00", "11:30", "13:00", "18:00"],
+      "description": "",
+      "latitude": 50.087189,
+      "longitude": 19.874402
     },
     {
       "name": "Kraków, Bronowickie: św. Wojciecha",
@@ -2258,8 +2289,6 @@ const clients = {
     },
     {
       "name": "Łódź: Parafia pw Najświętszego Sakramentu",
-      "schedule": "http://www.najswietszy-sakrament.pl/?p=main&what=115/#node-",
-      "announcement": "http://www.najswietszy-sakrament.pl/?p=main&what=88/#node-",
       "contact": "http://www.najswietszy-sakrament.pl/?p=main&what=12/#node-",
       "other": "",
       "live": "",
@@ -2268,6 +2297,18 @@ const clients = {
       "description": "",
       "latitude": 51.81925,
       "longitude": 19.44077
+    },
+    {
+      "name": "Łódź: św. Wojciecha",
+      "contact": "https://parafiawojciecha.com/",
+      "other": "",
+      "live": "https://www.youtube.com/@sw_wojciech_lodz/streams",
+      "active": false,
+      "week": ["06:30", "08:00", "17:00", "18:00"],
+      "sunday": ["06:30", "08:00", "09:30", "11:00", "12:30", "18:00"],
+      "description": "",
+      "latitude": 51.713100,
+      "longitude": 19.488692
     },
     {
       "name": "Łódź, Julianów: Parafia Najświętszego Serca Jezusowego i św. Marii Małgorzaty Alacoque",
@@ -3634,8 +3675,6 @@ const clients = {
     },
     {
       "name": "Ryki: Parafia Najświętszego Zbawiciela",
-      "schedule": "https://parafia-ryki.pl/",
-      "announcement": "https://parafia-ryki.pl/ogloszenia",
       "contact": "https://parafia-ryki.pl/kontakt",
       "other": "",
       "live": "",
@@ -3644,6 +3683,18 @@ const clients = {
       "description": "",
       "latitude": 51.627019,
       "longitude": 21.928789
+    },
+    {
+      "name": "Rzepiennik Biskupi: Wniebowzięcia Najświętszej Maryi Panny",
+      "contact": "https://parafiarzepiennik.pl/",
+      "other": "",
+      "live": "https://www.youtube.com/@rzepiennikwnmp4081/streams",
+      "active": true,
+      "week": ["06:30", "07:00", "18:00"],
+      "sunday": ["08:00", "11:00", "16:00"],
+      "description": "",
+      "latitude": 49.797529,
+      "longitude": 21.051784
     },
     {
       "name": "Rzeszów: Parafia św. Michała Archanioła",
