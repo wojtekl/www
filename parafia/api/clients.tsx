@@ -1718,6 +1718,17 @@ const clients = {
       "longitude": 19.916451
     },
     {
+      "name": "Kraków: Św. Wojciecha",
+      "contact": "https://wojciechnarynku.pl/",
+      "other": "",
+      "live": "https://www.youtube.com/@parafiasw.wojciechawkrakow4334",
+      "week": ["15:15", "21:37*"],
+      "sunday": ["12:15", "19:00lat", "21:37*"],
+      "description": "",
+      "latitude": 50.060888,
+      "longitude": 19.937737
+    },
+    {
       "name": "Kraków, Bronowice Małe: św. Antoniego z Padwy",
       "contact": "https://parafia.bronowicemale.pl/",
       "other": "",
@@ -3064,12 +3075,50 @@ const clients = {
       "longitude": 21.281333
     },
     {
-      "name": "Poznań: Parafia pw św. Rocha",
-      "schedule": "https://swroch.archpoznan.pl/msze-sw-i-nabozenstwa",
-      "announcement": "https://swroch.archpoznan.pl/ogloszenia",
-      "contact": "https://swroch.archpoznan.pl/kontakt",
+      "name": "Płońsk: Parafia pw św. Michała Archanioła",
+      "schedule": "https://michalplonsk.pl/intencje/#content",
+      "announcement": "https://michalplonsk.pl/category/ogloszenia-parafialne/",
+      "contact": "https://michalplonsk.pl/kontakt/#content",
+      "other": "https://michalplonsk.pl/cmentarz/#content",
+      "live": "",
+      "week": ["07:00", "18:00"],
+      "sunday": ["07:00", "08:30", "10:00", "11:30", "16:00", "18:00"],
+      "description": "",
+      "latitude": 52.622166,
+      "longitude": 20.374054
+    },
+    {
+      "name": "Podegrodzie: Parafia św. Jakuba",
+      "schedule": "https://parafiapodegrodzie.pl/intencje/#main",
+      "announcement": "https://parafiapodegrodzie.pl/ogloszenia/#main",
+      "contact": "https://parafiapodegrodzie.pl/kancelaria/#main",
+      "other": "http://mogily.pl/podegrodzie",
+      "live": "",
+      "week": ["06:00", "06:30", "17:00*"],
+      "sunday": ["07:00", "09:00", "11:00", "16:00"],
+      "description": "",
+      "latitude": 49.577355,
+      "longitude": 20.585984
+    },
+    {
+      "name": "Pogwizdów: Parafia pw św. Jana Nepomucena",
+      "schedule": "https://parafiapogwizdow.ox.pl",
+      "announcement": "https://parafiapogwizdow.ox.pl/aktualnosci",
+      "contact": "https://parafiapogwizdow.ox.pl",
+      "other": "",
+      "live": "https://www.youtube.com/@parafiaswjananepomucenawpo2518/streams",
+      "week": ["07:00", "18:00"],
+      "sunday": ["07:30", "10:00", "11:30", "16:30"],
+      "description": "",
+      "latitude": 49.804657,
+      "longitude": 18.603684
+    },
+    {
+      "name": "Poznań: Św. Rocha",
+      "contact": "https://swroch.archpoznan.pl/",
       "other": "",
       "live": "https://www.youtube.com/@parafiasw.rochawpoznaniu5822/streams",
+      "active": true,
       "week": ["07:00", "08:00*", "18:00"],
       "sunday": ["07:00", "08:00", "09:30", "11:00", "12:15", "15:00*", "18:00", "20:00"],
       "description": "",
@@ -3129,8 +3178,6 @@ const clients = {
     },
     {
       "name": "Poznań, Zieliniec: Parafia pw Matki Bożej Różańcowej",
-      "schedule": "https://www.zieliniec-parafia.pl/index.html",
-      "announcement": "https://www.zieliniec-parafia.pl/oglo.html",
       "contact": "https://www.zieliniec-parafia.pl/kontakt.html",
       "other": "",
       "live": "https://www.youtube.com/@parafiapoznanzieliniec/streams",
@@ -3141,48 +3188,18 @@ const clients = {
       "longitude": 17.048547
     },
     {
-      "name": "Płońsk: Parafia pw św. Michała Archanioła",
-      "schedule": "https://michalplonsk.pl/intencje/#content",
-      "announcement": "https://michalplonsk.pl/category/ogloszenia-parafialne/",
-      "contact": "https://michalplonsk.pl/kontakt/#content",
-      "other": "https://michalplonsk.pl/cmentarz/#content",
-      "live": "",
-      "week": ["07:00", "18:00"],
-      "sunday": ["07:00", "08:30", "10:00", "11:30", "16:00", "18:00"],
-      "description": "",
-      "latitude": 52.622166,
-      "longitude": 20.374054
-    },
-    {
-      "name": "Podegrodzie: Parafia św. Jakuba",
-      "schedule": "https://parafiapodegrodzie.pl/intencje/#main",
-      "announcement": "https://parafiapodegrodzie.pl/ogloszenia/#main",
-      "contact": "https://parafiapodegrodzie.pl/kancelaria/#main",
-      "other": "http://mogily.pl/podegrodzie",
-      "live": "",
-      "week": ["06:00", "06:30", "17:00*"],
-      "sunday": ["07:00", "09:00", "11:00", "16:00"],
-      "description": "",
-      "latitude": 49.577355,
-      "longitude": 20.585984
-    },
-    {
-      "name": "Pogwizdów: Parafia pw św. Jana Nepomucena",
-      "schedule": "https://parafiapogwizdow.ox.pl",
-      "announcement": "https://parafiapogwizdow.ox.pl/aktualnosci",
-      "contact": "https://parafiapogwizdow.ox.pl",
+      "name": "Poznań: św. Wojciecha",
+      "contact": "http://www.swietywojciech.archpoznan.pl/",
       "other": "",
-      "live": "https://www.youtube.com/@parafiaswjananepomucenawpo2518/streams",
-      "week": ["07:00", "18:00"],
-      "sunday": ["07:30", "10:00", "11:30", "16:30"],
+      "live": "https://www.youtube.com/@parafiasw.wojciechawpoznan1067/streams",
+      "week": ["08:30sob", "18:30"],
+      "sunday": ["09:00", "11:00", "12:15", "18:00", "20:15*"],
       "description": "",
-      "latitude": 49.804657,
-      "longitude": 18.603684
+      "latitude": 52.413598,
+      "longitude": 16.932442
     },
     {
       "name": "Poznań: Parafia pw św. Jadwigi Królowej",
-      "schedule": "",
-      "announcement": "",
       "contact": "https://jadwiga.poznan.pl/",
       "other": "",
       "live": "https://www.youtube.com/@parafiapw.sw.jadwigikrolow9071/streams",
@@ -3519,8 +3536,6 @@ const clients = {
     },
     {
       "name": "Ropczyce: Parafia św. Barbary",
-      "schedule": "http://swbarbara.r-ce.pl/intencje/",
-      "announcement": "http://swbarbara.r-ce.pl/ogloszenia/",
       "contact": "http://swbarbara.r-ce.pl/kontakt/",
       "other": "",
       "live": "https://www.youtube.com/@parafiaswbarbaryropczyce3707/streams",
@@ -3529,6 +3544,18 @@ const clients = {
       "description": "",
       "latitude": 50.061364,
       "longitude": 21.603490
+    },
+    {
+      "name": "Ropczyce: Św. Urszuli Ledóchowskiej",
+      "contact": "http://www.swurszularopczyce.parafia.info.pl/?p=main&what=1",
+      "other": "",
+      "live": "https://www.youtube.com/@parafiasw.urszuliledochows5410/streams",
+      "active": true,
+      "week": ["18:00"],
+      "sunday": ["08:00", "10:30"],
+      "description": "",
+      "latitude": 50.033732,
+      "longitude": 21.621341
     },
     {
       "name": "Rosko: Parafia św.Stanisława Biskupa",
@@ -4166,8 +4193,6 @@ const clients = {
     },
     {
       "name": "Szczecin: Parafia pw Świętego Ducha",
-      "schedule": "",
-      "announcement": "",
       "contact": "http://parafiazdroje.pl/",
       "other": "",
       "live": "https://www.youtube.com/@ParafiaZdrojeSzczecin/streams",
@@ -4176,6 +4201,18 @@ const clients = {
       "description": "",
       "latitude": 53.380428,
       "longitude": 14.633623
+    },
+    {
+      "name": "Szczecin: Św. Mikołaja Biskupa",
+      "contact": "http://mikolaj.szczecin.pl/",
+      "other": "",
+      "live": "https://www.youtube.com/@parafiasw.mikoajabiskupaws8641/streams",
+      "active": true,
+      "week": ["07:00", "18:00"],
+      "sunday": ["08:00", "09:30", "11:00", "12:30", "18:00"],
+      "description": "",
+      "latitude": 53.452966,
+      "longitude": 14.568070
     },
     {
       "name": "Szczekociny: Parafia Św. Bartłomieja",
