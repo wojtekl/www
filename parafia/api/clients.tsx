@@ -672,8 +672,6 @@ const clients = {
     },
     {
       "name": "Gawłuszowice: Parafia pw św. Wojciecha Biskupa i Męczennika",
-      "schedule": "https://parafiagawluszowice.pl/intencje-mszalne/#pagelayout_area",
-      "announcement": "https://parafiagawluszowice.pl/ogloszenia-parafialne/#pagelayout_area",
       "contact": "https://parafiagawluszowice.pl/kontakt/",
       "other": "http://mogily.pl/gawluszowice",
       "live": "",
@@ -682,6 +680,18 @@ const clients = {
       "description": "",
       "latitude": 50.412695,
       "longitude": 21.381232
+    },
+    {
+      "name": "Gdańsk: Św. Maksymiliana Kolbego",
+      "contact": "https://kolbe.diecezja.gda.pl/",
+      "other": "",
+      "live": "https://www.youtube.com/@parafiasw.maksymilianakolb2826/streams",
+      "active": false,
+      "week": ["06:30", "07:00szk", "18:00"],
+      "sunday": ["07:00", "08:00", "09:30", "11:00", "12:30", "18:00"],
+      "description": "",
+      "latitude": 54.355315,
+      "longitude": 18.605781
     },
     {
       "name": "Gdańsk, Przymorze: Parafia pw św. Brata Alberta",
@@ -3572,8 +3582,6 @@ const clients = {
     },
     {
       "name": "Ruda Śląska: Parafia św. Piusa X",
-      "schedule": "http://www.piusx-rsl.pl/category/intencje-mszalne/#Content",
-      "announcement": "http://www.piusx-rsl.pl/category/ogloszenia/#Content",
       "contact": "http://www.piusx-rsl.pl/contact/#Content",
       "other": "http://www.piusx-rsl.pl/pogrzeb/",
       "live": "",
@@ -3582,6 +3590,30 @@ const clients = {
       "description": "",
       "latitude": 50.304157,
       "longitude": 18.857421
+    },
+    {
+      "name": "Ruda Śląska: Św. Józefa",
+      "contact": "https://www.sjozef.pl/index.php",
+      "other": "",
+      "live": "https://www.youtube.com/@parafiasw.jozefawrudziesla1540/streams",
+      "active": true,
+      "week": ["07:00", "18:00"],
+      "sunday": ["07:00", "09:00", "11:00", "13:00", "16:30", "20:00"],
+      "description": "",
+      "latitude": 50.319534,
+      "longitude": 18.856321
+    },
+    {
+      "name": "Ruda Śląska, Bielszowice: Św. Marii Magdaleny",
+      "contact": "https://parafiabielszowice.pl/",
+      "other": "",
+      "live": "https://www.youtube.com/@parafiabielszowicepl/streams",
+      "active": true,
+      "week": ["07:30", "16:00pt", "18:00"],
+      "sunday": ["08:00", "10:00", "11:30", "16:00"],
+      "description": "",
+      "latitude": 50.268302,
+      "longitude": 18.834802
     },
     {
       "name": "Ruda Śląska, Halemba: Parafia pw Bożego Narodzenia",
@@ -4502,8 +4534,6 @@ const clients = {
     },
     {
       "name": "Tychy: Parafia pw bł. Karoliny Kózkówny",
-      "schedule": "https://karolina.tychy.pl/intencje",
-      "announcement": "https://karolina.tychy.pl/ogloszenia",
       "contact": "https://karolina.tychy.pl/kontakt",
       "other": "",
       "live": "https://www.youtube.com/watch?v=VlGOilCMKOU",
@@ -4512,6 +4542,18 @@ const clients = {
       "description": "",
       "latitude": 50.102983,
       "longitude": 18.986244
+    },
+    {
+      "name": "Tychy: Św. Marii Magdaleny",
+      "contact": "https://mmtychy.pl/",
+      "other": "",
+      "live": "https://www.youtube.com/@parafia_Marii_Magdaleny-Tychy/streams",
+      "active": false,
+      "week": ["06:30szk", "07:00wak", "08:00szk", "18:30"],
+      "sunday": ["07:30", "09:00", "10:30", "12:00", "15:30", "20:00"],
+      "description": "",
+      "latitude": 50.130449,
+      "longitude": 18.981910
     },
     {
       "name": "Tychy, Wartogłowiec: Parafia pw św. Józefa Robotnika",
