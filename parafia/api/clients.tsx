@@ -61,6 +61,18 @@ const clients = {
       "longitude": 21.36734
     },
     {
+      "name": "Bełk: Św. Jana Sarkandra",
+      "contact": "https://parafiabelk.pl/",
+      "other": "",
+      "live": "https://www.youtube.com/@Parafia%C5%9Bw.JanaSarkandrawBe%C5%82ku/streams",
+      "active": true,
+      "week": ["07:00", "17:00sob", "18:00*"],
+      "sunday": ["07:30", "10:30", "16:00"],
+      "description": "",
+      "latitude": 50.131169,
+      "longitude": 18.708496
+    },
+    {
       "name": "Bełżyce: Nawrócenia św. Pawła",
       "contact": "https://parafia.belzyce.pl/",
       "other": "https://www.polskie-cmentarze.pl/pl/Spis-cmentarzy/Wojewodztwo-Lubelskie/Powiat-lubelski/Gmina-Belzyce/Belzyce/Cmentarz-Rzymskokatolicki",
@@ -1739,6 +1751,18 @@ const clients = {
       "longitude": 19.937737
     },
     {
+      "name": "Kraków: Św. Jana Chrzciciela",
+      "contact": "https://www.janchrzciciel.eu/",
+      "other": "",
+      "live": "https://www.youtube.com/@parafiasw.janachrzcicielaw7664/streams",
+      "active": true,
+      "week": ["06:30", "07:00", "08:00", "18:30"],
+      "sunday": ["07:30", "09:00", "10:30", "12:00", "13:30", "18:00", "19:30"],
+      "description": "",
+      "latitude": 50.089452,
+      "longitude": 19.970183
+    },
+    {
       "name": "Kraków, Bronowice Małe: św. Antoniego z Padwy",
       "contact": "https://parafia.bronowicemale.pl/",
       "other": "",
@@ -2156,8 +2180,6 @@ const clients = {
     },
     {
       "name": "Lublin: Parafia Niepokalanego Serca Maryi i św. Franciszka",
-      "schedule": "https://poczekajka.pl/liturgie/porzadek-mszy-sw/#main",
-      "announcement": "https://poczekajka.pl/ogl-duszpasterskie/#main",
       "contact": "https://poczekajka.pl/kontakt/",
       "other": "",
       "live": "https://www.youtube.com/watch?v=BW7XJ8wXZvU",
@@ -2166,6 +2188,17 @@ const clients = {
       "description": "",
       "latitude": 51.241296,
       "longitude": 22.507280
+    },
+    {
+      "name": "Lublin: Św. Jana Kantego",
+      "contact": "https://jankanty.lublin.pl/",
+      "other": "",
+      "live": "https://www.youtube.com/@Parafia%C5%9Bw.JanaKantegowLublinie/streams",
+      "week": ["06:00ror", "07:00*", "18:00"],
+      "sunday": ["07:00", "08:30", "10:00", "11:30", "13:00", "18:00", "20:00"],
+      "description": "",
+      "latitude": 51.222994,
+      "longitude": 22.491843
     },
     {
       "name": "Lublin: Parafia pw Świętej Rodziny",
