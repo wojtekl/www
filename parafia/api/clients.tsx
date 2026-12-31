@@ -1801,6 +1801,18 @@ const clients = {
       "longitude": 19.894253
     },
     {
+      "name": "Kraków, Krowodrza: Parafia pw św. Jadwigi Królowej",
+      "contact": "https://jadwiga.eparafia.pl/",
+      "other": "",
+      "live": "https://www.youtube.com/@sw.jadwigikrakow/streams",
+      "active": true,
+      "week": ["06:30", "07:00", "08:00", "18:30"],
+      "sunday": ["07:00", "09:00", "11:00", "12:30", "18:30", "20:00"],
+      "description": "",
+      "latitude": 50.084023,
+      "longitude": 19.922740
+    },
+    {
       "name": "Kraków, Nowa Huta: Parafia Matki Bożej Królowej Polski",
       "schedule": "https://www.arkapana.pl/index.php/parafia/msze-swiete-i-nabozenstwa.html#sp-component",
       "announcement": "https://www.arkapana.pl/index.php/aktualnosci/ogloszenia-parafialne.html#sp-component",
@@ -1864,19 +1876,6 @@ const clients = {
       "description": "",
       "latitude": 50.083642,
       "longitude": 19.975607
-    },
-    {
-      "name": "Kraków, Krowodrza: Parafia pw św. Jadwigi Królowej",
-      "schedule": "https://swietajadwiga.diecezja.pl/kalendarz",
-      "announcement": "https://swietajadwiga.diecezja.pl/ogloszenia",
-      "contact": "https://jadwiga.eparafia.pl/",
-      "other": "",
-      "live": "https://www.youtube.com/watch?v=MUmnnP_gCWE",
-      "week": ["06:30", "07:00", "08:00", "18:30"],
-      "sunday": ["07:00", "09:00", "11:00", "12:30", "18:30", "20:00"],
-      "description": "",
-      "latitude": 50.084023,
-      "longitude": 19.922740
     },
     {
       "name": "Kraków, Swoszowice: Opatrzności Bożej",
