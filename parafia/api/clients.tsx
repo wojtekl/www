@@ -61,6 +61,18 @@ const clients = {
       "longitude": 21.36734
     },
     {
+      "name": "Belsk Duży: Świętej Trójcy",
+      "contact": "https://parafiaswtrojcy.pl/",
+      "other": "",
+      "live": "https://www.youtube.com/@parafiaswietejtrojcywbelsk1007/streams",
+      "active": false,
+      "week": ["08:00", "18:00"],
+      "sunday": ["09:00", "12:00", "17:00", "19:00wak"],
+      "description": "",
+      "latitude": 51.826366,
+      "longitude": 20.809101
+    },
+    {
       "name": "Bełk: Św. Jana Sarkandra",
       "contact": "https://parafiabelk.pl/",
       "other": "",
@@ -481,6 +493,18 @@ const clients = {
       "longitude": 20.61378
     },
     {
+      "name": "Cieszyn: Św. Elżbiety",
+      "contact": "https://elzbieta.diecezjabielsko.pl/",
+      "other": "",
+      "live": "https://www.youtube.com/@parafiasw.elzbietywcieszyn5389/streams",
+      "active": true,
+      "week": ["06:30*", "07:30sob", "18:00*"],
+      "sunday": ["07:30", "09:30", "11:30", "18:00"],
+      "description": "",
+      "latitude": 49.753003,
+      "longitude": 18.639961
+    },
+    {
       "name": "Cieszyn, Pastwiska: Opatrzności Bożej",
       "contact": "http://opatrznoscbozacieszyn.pl/",
       "other": "",
@@ -581,16 +605,27 @@ const clients = {
     },
     {
       "name": "Dębica: Parafia pw Miłosierdzia Bożego",
-      "schedule": "https://debicamilosierdzia.parafialnastrona.pl/intencje-i-nabozenstwa",
-      "announcement": "https://debicamilosierdzia.parafialnastrona.pl/ogloszenia",
       "contact": "https://debicamilosierdzia.parafialnastrona.pl/kontakt",
       "other": "https://debicamilosierdzia.parafialnastrona.pl/zmarli",
       "live": "https://www.youtube.com/@parafiamiosierdziabozegode9211/streams",
+      "active": true,
       "week": ["06:00", "07:00", "08:00*", "18:00"],
       "sunday": ["06:30", "08:00", "09:30", "11:00", "13:00", "15:00", "18:00"],
       "description": "",
       "latitude": 50.048977,
       "longitude": 21.426467
+    },
+    {
+      "name": "Dębica: Św. Jadwigi",
+      "contact": "https://jadwigadebica.pl/",
+      "other": "",
+      "live": "https://www.youtube.com/@Parafia%C5%9Awi%C4%99tejJadwigiwD%C4%99bicy",
+      "active": false,
+      "week": ["06:00", "07:00", "08:00", "18:00"],
+      "sunday": ["06:00", "07:30", "09:00", "10:30", "12:00", "14:00", "17:00", "19:00"],
+      "description": "",
+      "latitude": 50.053023,
+      "longitude": 21.413797
     },
     {
       "name": "Dębowiec: Najświętszej Maryi Panny z La Salette",
@@ -1059,16 +1094,27 @@ const clients = {
     },
     {
       "name": "Grabownica Starzeńska: Parafia pw św. Mikołaja i św. Józefa",
-      "schedule": "https://parafiagrabownica.pl/index.php/ogloszenia",
-      "announcement": "https://parafiagrabownica.pl/index.php/ogloszenia",
       "contact": "https://parafiagrabownica.pl/index.php/kontakt",
       "other": "",
       "live": "https://www.youtube.com/watch?v=rxPnLMj_Ogs",
+      "active": false,
       "week": ["07:00", "17:00+1"],
       "sunday": ["08:00", "09:30", "11:00", "16:00"],
       "description": "",
       "latitude": 49.659341,
       "longitude": 22.073781
+    },
+    {
+      "name": "Grębów: Św. Wojciecha",
+      "contact": "https://parafia-grebow.com/",
+      "other": "",
+      "live": "https://www.youtube.com/@parafiasw.wojciechawgrebow8554/streams",
+      "active": false,
+      "week": ["07:00", "17:00zim", "18:00lat"],
+      "sunday": ["07:30", "11:00", "17:00"],
+      "description": "",
+      "latitude": 50.565509,
+      "longitude": 21.877408
     },
     {
       "name": "Grodno: Parafia pw św. Franciszka Ksawerego",
@@ -1983,12 +2029,11 @@ const clients = {
       "longitude": 20.883701
     },
     {
-      "name": "Krynica-Zdrój: Parafia pw Wniebowzięcia NMP",
-      "schedule": "https://wnmpkrynica.pl/",
-      "announcement": "https://wnmpkrynica.pl/ogloszeniaparafialne",
+      "name": "Krynica-Zdrój: Wniebowzięcia NMP",
       "contact": "https://wnmpkrynica.pl/kontakt",
       "other": "",
       "live": "https://www.youtube.com/@wnmp-krynica-zdroj/streams",
+      "active": true,
       "week": ["06:15", "07:00", "09:00", "19:00"],
       "sunday": ["06:00", "07:30", "09:00", "10:30", "12:00", "15:00", "19:00"],
       "description": "",
@@ -3726,12 +3771,11 @@ const clients = {
       "longitude": 18.496932
     },
     {
-      "name": "Rybnik, Popielów: Parafia pw Trójcy Przenajświętszej",
-      "schedule": "https://www.trojcaswieta.org.pl/index.php/intencje-mszalne",
-      "announcement": "https://www.trojcaswieta.org.pl/index.php/ogloszenia-duszpasterskie",
+      "name": "Rybnik, Popielów: Trójcy Przenajświętszej",
       "contact": "https://www.trojcaswieta.org.pl/",
       "other": "http://rybnikpopielow.polski-cmentarz.pl/grobonet/start.php?id=form",
       "live": "https://www.youtube.com/@parafiatrojcyprzenajswiets5502/streams",
+      "active": true,
       "week": ["07:00", "18:00"],
       "sunday": ["07:00", "09:00", "11:00", "17:00"],
       "description": "",
@@ -4140,12 +4184,11 @@ const clients = {
       "longitude": 20.558665
     },
     {
-      "name": "Strachocina: Parafia pw św. Katarzyny Aleksandryjskiej",
-      "schedule": "https://strachocina.przemyska.pl/index.php?id=3&subpage=1",
-      "announcement": "https://strachocina.przemyska.pl/index.php?id=3&subpage=1",
+      "name": "Strachocina: Św. Katarzyny Aleksandryjskiej",
       "contact": "https://strachocina.przemyska.pl/index.php?id=7",
       "other": "https://strachocina.przemyska.pl/index.php?id=5&subpage=7",
       "live": "https://strachocina.przemyska.pl/index.php?id=2&subpage=21",
+      "active": true,
       "week": ["17:00"],
       "sunday": ["07:30", "10:30", "15:30"],
       "description": "",
@@ -4244,11 +4287,10 @@ const clients = {
     },
     {
       "name": "Szamotuły: Parafia pw Świętego Krzyża",
-      "schedule": "https://parafiaswkrzyz.pl/intencje-mszalne/",
-      "announcement": "https://parafiaswkrzyz.pl/#ogloszenia-parafialne",
-      "contact": "https://parafiaswkrzyz.pl/#footer",
+      "contact": "https://parafiaswkrzyz.pl",
       "other": "",
       "live": "https://www.youtube.com/@parafiaswietykrzyzszamotuy9205/streams",
+      "active": false,
       "week": ["08:30", "18:30"],
       "sunday": ["08:00", "09:45", "11:00", "12:15", "20:00"],
       "description": "",
@@ -4526,17 +4568,28 @@ const clients = {
       "longitude": 18.609571
     },
     {
-      "name": "Toruń, Czerniewice: Parafia pw Matki Bożej Łaskawej",
-      "schedule": "https://parafiaczerniewice.pl/intencje/intencje.html",
-      "announcement": "https://parafiaczerniewice.pl/ogloszenia/ogloszenia.html",
+      "name": "Toruń, Czerniewice: Matki Bożej Łaskawej",
       "contact": "https://parafiaczerniewice.pl/kontakt/kontakt.html",
       "other": "",
       "live": "https://www.youtube.com/@parafiaczerniewice/streams",
+      "active": false,
       "week": ["08:00*", "18:00*"],
       "sunday": ["08:00", "10:00", "12:00"],
       "description": "",
       "latitude": 52.975108,
       "longitude": 18.684383
+    },
+    {
+      "name": "Trzebnica: Św. Bartłomieja Apostoła i św. Jadwigi",
+      "contact": "https://bazylika-trzebnica.pl/",
+      "other": "",
+      "live": "https://www.youtube.com/@parafiatrzebnica9691/streams",
+      "active": true,
+      "week": ["06:15", "07:00", "12:00", "18:30"],
+      "sunday": ["06:30", "08:00", "09:30", "11:00", "12:30", "14:00", "18:30", "20:00"],
+      "description": "",
+      "latitude": 51.309534,
+      "longitude": 17.067009
     },
     {
       "name": "Trzemeśnia: Parafia pw św. Klemensa Papieża i Męczennika",
@@ -4614,17 +4667,52 @@ const clients = {
       "longitude": 20.323943
     },
     {
-      "name": "Tyszowce: Parafia św. Leonarda",
-      "schedule": "http://parafia.tyszowce.pl/intencje-mszalne/#content",
-      "announcement": "http://parafia.tyszowce.pl/ogloszenia-parafialne/#content",
+      "name": "Tyszowce: Św. Leonarda",
       "contact": "http://parafia.tyszowce.pl/duszpasterstwo/#content",
       "other": "",
       "live": "",
+      "active": false,
       "week": ["07:00", "17:00"],
       "sunday": ["08:00", "09:30", "12:00", "16:00"],
       "description": "",
       "latitude": 50.61047,
       "longitude": 23.70699
+    },
+    {
+      "name": "Ustka: Św. Pio",
+      "contact": "https://www.pio.koszalin.opoka.org.pl/",
+      "other": "",
+      "live": "https://www.youtube.com/@Parafiaustka/streams",
+      "active": true,
+      "week": ["18:00*"],
+      "sunday": ["08:00", "10:00", "12:00", "18:00", "19:00wak"],
+      "description": "",
+      "latitude": 54.572693,
+      "longitude": 16.850570
+    },
+    {
+      "name": "Ustrobna: Św. Jana Kantego",
+      "contact": "https://www.ustrobna.pl/",
+      "other": "http://mogily.pl/ustrobna",
+      "live": "https://www.youtube.com/@parafiaustrobna/streams",
+      "active": true,
+      "week": ["18:00"],
+      "sunday": ["07:30", "11:00", "18:00"],
+      "description": "",
+      "latitude": 49.747244,
+      "longitude": 21.698966
+    },
+    {
+      "name": "Ustrobna, Bajdy: Św. Jadwigi Królowej",
+      "contact": "https://www.ustrobna.pl/",
+      "other": "http://mogily.pl/bajdy",
+      "live": "https://www.youtube.com/@parafiaustrobna-bajdy.9366/streams",
+      "active": true,
+      "week": ["17:00"],
+      "sunday": ["09:00"],
+      "description": "",
+      "latitude": 49.759537,
+      "longitude": 21.668891
     },
     {
       "name": "Walce: Parafia pw św. Walentego",
@@ -4795,17 +4883,28 @@ const clients = {
       "longitude": 20.06023
     },
     {
-      "name": "Wietlin: Parafia pw Narodzenia Najświętszej Maryi Panny",
-      "schedule": "https://wietlin.przemyska.pl/intencje-mszalne/",
-      "announcement": "https://wietlin.przemyska.pl/ogloszenia/",
+      "name": "Wietlin: Narodzenia Najświętszej Maryi Panny",
       "contact": "https://wietlin.przemyska.pl/kontakt/",
       "other": "",
       "live": "https://www.youtube.com/@ParafiaWietlin",
+      "active": true,
       "week": ["18:00"],
       "sunday": ["07:30", "11:00"],
       "description": "",
       "latitude": 50.003455,
       "longitude": 22.809379
+    },
+    {
+      "name": "Wierzchosławice: Matki Bożej Pocieszenia",
+      "contact": "https://wierzchoslawice.diecezja.tarnow.pl/",
+      "other": "https://wierzchoslawice.grobonet.com/grobonet/start.php",
+      "live": "https://www.youtube.com/@parafiawierzchosawice4589/streams",
+      "active": false,
+      "week": ["06:30", "17:00zim", "18:00lat"],
+      "sunday": ["06:30", "08:00", "09:30", "11:00", "17:00"],
+      "description": "",
+      "latitude": 50.019382,
+      "longitude": 20.858850
     },
     {
       "name": "Wiśniowa: Parafia pw św. Marcina",
@@ -4873,17 +4972,28 @@ const clients = {
       "longitude": 22.247336
     },
     {
-      "name": "Wojków: Parafia pw Niepokalanego Poczęcia NMP",
-      "schedule": "https://parafiawojkow.pl/category/intencje-mszalne/",
-      "announcement": "https://parafiawojkow.pl/category/ogloszenie/",
+      "name": "Wojków: Niepokalanego Poczęcia NMP",
       "contact": "https://parafiawojkow.pl/kontakt-2/",
       "other": "",
       "live": "https://www.youtube.com/@parafiawojkow7473/streams",
+      "active": false,
       "week": ["18:00"],
       "sunday": ["08:00", "10:00", "12:00"],
       "description": "",
       "latitude": 51.587546,
       "longitude": 18.429807
+    },
+    {
+      "name": "Wojnicz: Św. Wawrzyńca Męczennika",
+      "contact": "https://www.wojnicz.diecezjatarnow.pl/",
+      "other": "",
+      "live": "https://www.youtube.com/@parafiawojnicz5531/streams",
+      "active": false,
+      "week": ["06:00", "15:00piat", "18:00"],
+      "sunday": ["06:00", "08:00", "09:30", "11:00", "12:30", "18:00"],
+      "description": "",
+      "latitude": 49.956028,
+      "longitude": 20.836768
     },
     {
       "name": "Wola Mielecka: Parafia pw Bożej Opatrzności",
@@ -4938,17 +5048,28 @@ const clients = {
       "longitude": 17.041635
     },
     {
-      "name": "Wrocław: Parafia pw św. Klemensa Marii Dworzaka",
-      "schedule": "https://dworzak.jezuici.pl/intencje-mszalne",
-      "announcement": "https://dworzak.jezuici.pl/ogloszenia-parafialne",
+      "name": "Wrocław: Św. Klemensa Marii Dworzaka",
       "contact": "https://dworzak.jezuici.pl/kontakt/",
       "other": "",
       "live": "https://www.youtube.com/@parafiak.dworzaka149/streams",
+      "active": true,
       "week": ["06:30", "08:00", "18:00", "19:30*"],
       "sunday": ["07:30", "09:00", "10:30", "12:00", "16:00", "18:00", "20:00"],
       "description": "",
       "latitude": 51.092895,
       "longitude": 16.986929
+    },
+    {
+      "name": "Wrocław, Strachocin: NMP Bolesnej",
+      "contact": "https://parafia.strachocin.wroc.pl/",
+      "other": "",
+      "live": "https://www.youtube.com/@parafiapw.nmpbolesnejwroca5788/streams",
+      "active": false,
+      "week": ["09:00", "18:00"],
+      "sunday": ["08:00", "09:30", "11:00", "12:30", "18:00", "20:00"],
+      "description": "",
+      "latitude": 51.104408,
+      "longitude": 17.145825
     },
     {
       "name": "Września: Parafia pw Świętego Ducha",
